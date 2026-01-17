@@ -1,7 +1,7 @@
 # 🏠 Документация AdvancedRoot
 
 ## Доступные разделы:
-- [🚀 Quick Start](Quick-Start) — Быстрый старт
+- [🚀 Quick Start](https://github.com/Gleb226283/AdvancedRoot/wiki/🚀-Quick-Start) — Быстрый старт
 - [📥 Installation](Installation) — Установка
 - [🔧 Troubleshooting](Troubleshooting) — Решение проблем
 
